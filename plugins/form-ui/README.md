@@ -1,6 +1,6 @@
 # form-ui
 
-An agent skill for designing forms that read clearly and feel responsive. Install it once, and Claude (or another agent that reads skills) applies it whenever you build, restyle or review a form: sign-in, sign-up, checkout, settings or onboarding.
+An agent skill for designing forms that read clearly and feel responsive. Install it once, and your AI agent applies it whenever you build, restyle or review a form: sign-in, sign-up, checkout, settings or onboarding.
 
 ## What it teaches
 
@@ -17,12 +17,13 @@ The six principles are inspired by the form patterns in fintech apps such as Rev
 
 ## Install
 
+Works with any AI agent that reads skills (Claude Code, Cursor, Codex, GitHub Copilot, Gemini CLI, Windsurf, OpenCode and more):
+
 ```
-claude plugin marketplace add meesa-makes-sense/khoobsoorat
-claude plugin install form-ui@khoobsoorat
+npx skills add meesa-makes-sense/khoobsoorat --skill form-ui
 ```
 
-Or copy [`skills/form-ui/`](skills/form-ui) into `~/.claude/skills/` (every project) or `<project>/.claude/skills/` (one project).
+This installs form-ui on its own, not the rest of the khoobsoorat collection. Add `-g` to install it for every project. Or copy [`skills/form-ui/`](skills/form-ui) into your agent's skills folder by hand.
 
 ## Use
 

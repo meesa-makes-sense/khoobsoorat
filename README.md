@@ -1,6 +1,6 @@
 # khoobsoorat
 
-Agent skills for designing interfaces, packaged as Claude Code plugins. *Khoobsoorat* is Urdu for "beautiful".
+Agent skills for designing interfaces. They work with any AI agent that reads skills. *Khoobsoorat* is Urdu for "beautiful".
 
 ## Skills
 
@@ -10,29 +10,33 @@ Agent skills for designing interfaces, packaged as Claude Code plugins. *Khoobso
 
 ## Install
 
-Add this repo as a plugin marketplace once:
+One command installs a skill into any AI agent that reads skills: Claude Code, Cursor, Codex, GitHub Copilot, Gemini CLI, Windsurf, OpenCode and more.
 
 ```
-claude plugin marketplace add meesa-makes-sense/khoobsoorat
+npx skills add meesa-makes-sense/khoobsoorat --skill form-ui
 ```
 
-Then install any skill from the table:
+khoobsoorat is a collection, not one bundle. Each skill installs on its own: `--skill form-ui` installs only form-ui and nothing else from this repo. Swap in the name of any skill from the table above to install just that one.
+
+The command detects the agents on your machine and asks where to install. Useful options:
 
 ```
-claude plugin install form-ui@khoobsoorat
+npx skills add meesa-makes-sense/khoobsoorat --skill form-ui -g       # every project, not just this one
+npx skills add meesa-makes-sense/khoobsoorat --skill '*'              # all skills in this repo at once
+npx skills add meesa-makes-sense/khoobsoorat --list                   # see what's available first
 ```
 
-Inside Claude Code you can use the slash commands instead: `/plugin marketplace add meesa-makes-sense/khoobsoorat`, then `/plugin install form-ui@khoobsoorat`.
-
-To get new skills and updates later:
+To get updates later:
 
 ```
-claude plugin marketplace update khoobsoorat
+npx skills update
 ```
 
-### Without the plugin system
+Needs Node.js 22.20 or later.
 
-Each skill is a plain folder with a `SKILL.md`. Copy `plugins/<skill>/skills/<skill>/` into `~/.claude/skills/` (every project) or `<project>/.claude/skills/` (one project). Other agents that read skills can use the same folder.
+### By hand
+
+Each skill is a plain folder with a `SKILL.md`. Copy `plugins/<skill>/skills/<skill>/` into your agent's skills folder, for example `~/.claude/skills/` or `~/.cursor/skills/`.
 
 ## Layout
 
