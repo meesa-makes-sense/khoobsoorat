@@ -1,0 +1,12 @@
+{
+  "name": "form-ui",
+  "version": "0.1.0",
+  "description": "Form design skill: floating labels, thumb-sized targets, a spacing rhythm, motion that keeps people oriented, and a submit button that follows progress.",
+  "author": {
+    "name": "Rameesa Q"
+  },
+  "homepage": "https://github.com/meesa-makes-sense/khoobsoorat/tree/main/plugins/form-ui",
+  "repository": "https://github.com/meesa-makes-sense/khoobsoorat",
+  "license": "Apache-2.0",
+  "keywords": ["forms", "ui", "design", "accessibility"]
+}

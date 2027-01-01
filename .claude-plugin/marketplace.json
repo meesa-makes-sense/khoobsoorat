@@ -1,0 +1,14 @@
+{
+  "name": "khoobsoorat",
+  "description": "Agent skills for designing interfaces.",
+  "owner": {
+    "name": "Rameesa Q"
+  },
+  "plugins": [
+    {
+      "name": "form-ui",
+      "source": "./plugins/form-ui",
+      "description": "Form design skill: floating labels, thumb-sized targets, a spacing rhythm, motion that keeps people oriented, and a submit button that follows progress."
+    }
+  ]
+}
